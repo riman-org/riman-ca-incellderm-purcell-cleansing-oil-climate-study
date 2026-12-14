@@ -858,5 +858,9 @@
       ],
       "conclusion": "Le Purcell Cleansing Oil d'INCELLDERM démontre une efficacité robuste pour maintenir l'intégrité de la barrière cutanée au sein des divers microclimats du Canada, comme en témoigne un score d'hydratation post-rinçage élevé (84,5 % T2B). Cependant, la pénétration du marché est entravée par des écarts de valeur perçue parmi les segments à revenus moyens et des obstacles logistiques dans le commerce de détail physique. Le NPS négatif souligne la nécessité d'une éducation des consommateurs plus solide et d'une optimisation des canaux. Le succès futur dépendra de l'exploitation de la validation B2B pour renforcer la confiance des consommateurs finaux, de l'adresse de la sensibilité aux prix par des stratégies de bundles et de l'amélioration de la disponibilité locale. En alignant la transparence réglementaire sur un engagement démographique ciblé, RIMAN peut transformer la satisfaction passive en plaidoyer actif pour la marque dans le paysage compétitif des cosmétiques dermatologiques canadiens."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
